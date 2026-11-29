@@ -1,7 +1,19 @@
 {
-  "generatedAt": "2026-11-29T13:19:16.697Z",
-  "commitCount": 2683,
+  "generatedAt": "2026-11-29T21:44:18.680Z",
+  "commitCount": 2685,
   "commits": [
+    {
+      "shortSha": "43cf0ee",
+      "message": "Update supplementary materials for Procedural Image Driven City Grid Generation",
+      "author": "Kasper",
+      "date": "2026-11-29T21:15:53Z"
+    },
+    {
+      "shortSha": "25ddbc3",
+      "message": "Update author information and refine document structure in research papers",
+      "author": "Kasper",
+      "date": "2026-11-29T21:15:22Z"
+    },
     {
       "shortSha": "8a2c845",
       "message": "Refine main.tex, results_m1.tex, conclusion.tex, design.tex, and discussion.tex for clarity and precision; update supplementary.log timestamp; add reproducibility zip file.",
