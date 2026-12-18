@@ -1,7 +1,97 @@
 {
-  "generatedAt": "2026-12-18T05:14:44.019Z",
-  "commitCount": 2685,
+  "generatedAt": "2026-12-18T11:18:08.916Z",
+  "commitCount": 2700,
   "commits": [
+    {
+      "shortSha": "6233fc6",
+      "message": "Merge pull request #1 from Kasper7777/local-work-2026-12-18",
+      "author": "Kazber",
+      "date": "2026-12-18T05:34:50Z"
+    },
+    {
+      "shortSha": "b2d774b",
+      "message": "GRIVAPP 2027 talk: the scripts that recorded the pickup clip, with the floor-height fix",
+      "author": "Kazber",
+      "date": "2026-12-18T05:33:54Z"
+    },
+    {
+      "shortSha": "6978b33",
+      "message": "WAGD 2026 paper: keep the local version 2 in its own folder so it merges cleanly with the revision already on GitHub",
+      "author": "Kazber",
+      "date": "2026-12-18T05:31:08Z"
+    },
+    {
+      "shortSha": "77d166d",
+      "message": "Research: the rest of the GRIVAPP 2027 paper folder and the WAGD 2026 paper updates",
+      "author": "Kazber",
+      "date": "2026-12-18T05:28:01Z"
+    },
+    {
+      "shortSha": "8f41b4d",
+      "message": "GRIVAPP 2027 talk: no speaker notes inside the deck (they are in Presenter_Notes)",
+      "author": "Kazber",
+      "date": "2026-12-18T03:21:42Z"
+    },
+    {
+      "shortSha": "8f6aace",
+      "message": "GRIVAPP 2027 talk: drop the PowerPoint lock file and ignore such files",
+      "author": "Kazber",
+      "date": "2026-12-18T03:21:00Z"
+    },
+    {
+      "shortSha": "f3d46df",
+      "message": "GRIVAPP 2027 talk: deck and presenter notes rebuilt with the new pickup clip",
+      "author": "Kazber",
+      "date": "2026-12-18T03:20:34Z"
+    },
+    {
+      "shortSha": "bb5905d",
+      "message": "GRIVAPP 2027 talk: pickup clip re-recorded with the feet on the floor",
+      "author": "Kazber",
+      "date": "2026-12-18T03:20:16Z"
+    },
+    {
+      "shortSha": "de29df1",
+      "message": "GRIVAPP 2027 talk: GIF copies of the clips (2)",
+      "author": "Kazber",
+      "date": "2026-12-18T02:50:06Z"
+    },
+    {
+      "shortSha": "c64817a",
+      "message": "GRIVAPP 2027 talk: GIF copies of the clips (1)",
+      "author": "Kazber",
+      "date": "2026-12-18T02:49:46Z"
+    },
+    {
+      "shortSha": "74e34b5",
+      "message": "GRIVAPP 2027 talk: source and spare clips",
+      "author": "Kazber",
+      "date": "2026-12-18T02:49:15Z"
+    },
+    {
+      "shortSha": "a450617",
+      "message": "GRIVAPP 2027 talk: clips used in the deck",
+      "author": "Kazber",
+      "date": "2026-12-18T02:48:47Z"
+    },
+    {
+      "shortSha": "f790477",
+      "message": "GRIVAPP 2027 talk: the previous version, kept for reference",
+      "author": "Kazber",
+      "date": "2026-12-18T02:48:23Z"
+    },
+    {
+      "shortSha": "a56b8cf",
+      "message": "GRIVAPP 2027 talk: the redesigned deck",
+      "author": "Kazber",
+      "date": "2026-12-18T02:48:04Z"
+    },
+    {
+      "shortSha": "d69c56a",
+      "message": "GRIVAPP 2027 talk: scripts, notes, PDF and images",
+      "author": "Kazber",
+      "date": "2026-12-18T02:47:48Z"
+    },
     {
       "shortSha": "43cf0ee",
       "message": "Update supplementary materials for Procedural Image Driven City Grid Generation",
